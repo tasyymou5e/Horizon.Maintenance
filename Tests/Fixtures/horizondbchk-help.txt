@@ -1,0 +1,23 @@
+usage: horizondbchk [--help] <command> [<args>]
+
+Commands:
+  --findDesktop      Find and report the state of a desktop pool
+  --enableDesktop    Enable provisioning for a desktop pool
+  --disableDesktop   Disable provisioning for a desktop pool
+  --findMachine      Find and report the state of a single machine
+  --removeMachine    Remove a machine's database entries
+  --scanMachines     Scan every machine and remove invalid entries
+
+Arguments:
+  --desktopName <name>     The desktop pool to act on
+  --machineName <name>     The machine to act on
+  --limit <maximum_deletes>
+                           Maximum number of machines to delete.
+                           The default is 1.
+  --force                  Do not prompt for confirmation
+  --noErrorCheck           Continue after a per-machine error
+  --verbose                Verbose output
+
+Notes:
+  Command and argument names are case sensitive.
+  --scanMachines does not remove machines in "Deleting" state.

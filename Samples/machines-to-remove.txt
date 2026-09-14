@@ -1,0 +1,27 @@
+# Machine list for "Database check and repair menu" -> 8, Remove MANY machines
+# from a list (Invoke-IcDbChkBulkRemove).
+#
+# One machine name per line. Blank lines and lines starting with # are ignored,
+# and surrounding whitespace is trimmed, so you can paste straight out of a
+# --scanMachines findings file and annotate it.
+#
+# Use the machine name Horizon knows, not the vCenter VM name and not the FQDN:
+#   right   W11-POOL-01-003
+#   wrong   W11-POOL-01-003.vdi.example.local
+#   wrong   cp-replica-8f2c1a...        (that is an internal clone - iccleanup's job)
+#
+# What this actually does, per name:
+#   horizondbchk.cmd --removeMachine --machineName <name> [--desktopName <pool>] --force
+#
+# So it deletes DATABASE RECORDS ONLY. The virtual machines stay in vCenter -
+# clean those up afterwards with iccleanup, or by hand. The toolkit asks you to
+# type REMOVE once, for the whole list, before it starts.
+#
+# Confirm every name first, ideally against a findings file from
+# instantclonelogs\Results\dbchk-findings_*_scanMachines.txt. horizondbchk does
+# not remove machines whose state is "Deleting", so leave those out and let
+# Horizon finish with them.
+
+W11-POOL-01-003
+W11-POOL-01-004
+W11-POOL-02-014

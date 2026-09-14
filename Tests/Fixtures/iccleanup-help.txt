@@ -1,0 +1,29 @@
+Instant Clone Cleanup Utility
+
+Usage: IcCleanup.cmd -vc <vCenter address> -uid <user id> [options]
+
+  -vc <address>          vCenter Server FQDN or IP address (required)
+  -uid <user>            vCenter user name, e.g. administrator@vsphere.local (required)
+  -skipCertVeri          Skip vCenter certificate verification
+  -includeFolders        Include VM folders when listing and deleting
+  -clientId <uuid>       Only operate on objects owned by this Horizon pod
+
+Interactive commands:
+
+  list [options]         List unused instant clone internal VMs
+  unprotect [options]    Remove the protected-entity flag
+  delete [options]       Unprotect and then delete
+  exit                   Leave the utility
+
+  After "list" the utility enters a context where the following apply to the
+  list just produced:
+
+    --index <n>[,<n>...]  Select entries from the last list by index
+    --all                 Select every entry from the last list
+    --output <file>       Write the listing to a file
+    back                  Return to the top-level prompt
+
+NOTE
+  At the top level, -I is the short form of --includeFolders.
+  In the post-list context, -I is the short form of --index.
+  Do not use the short form in scripts.

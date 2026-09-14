@@ -1,0 +1,14 @@
+Connecting to the Horizon LDAP database...
+Connected.
+
+Scanning all machines in all desktop pools.
+
+Checking desktop pool: W11-POOL-01
+  Machine W11-POOL-01-001: OK
+  Machine W11-POOL-01-002: OK
+
+Summary:
+  Machines scanned       : 2
+  Machines with problems : 0
+
+No problems were found.

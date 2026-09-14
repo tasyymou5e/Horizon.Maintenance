@@ -1,0 +1,25 @@
+Connecting to the Horizon LDAP database...
+Connected.
+
+Scanning all machines in all desktop pools.
+
+Checking desktop pool: W11-POOL-01
+  Machine W11-POOL-01-001: OK
+  Machine W11-POOL-01-002: OK
+  Machine W11-POOL-01-003: problem found - the virtual machine is missing in vCenter
+  Machine W11-POOL-01-004: problem found - the Active Directory computer account is missing
+  Machine W11-POOL-01-005: state is Deleting - not removed by this command
+
+Checking desktop pool: W11-POOL-02
+  Machine W11-POOL-02-001: OK
+  Machine W11-POOL-02-014: inconsistent database entry - no matching vCenter VM moid
+
+Summary:
+  Machines scanned                : 8
+  Machines with problems          : 3
+  Machines removed                : 1
+  Machines skipped (limit reached): 2
+
+Provisioning for desktop pool W11-POOL-01 has been disabled.
+Re-enable it with --enableDesktop --desktopName W11-POOL-01 when the
+remaining entries have been dealt with.

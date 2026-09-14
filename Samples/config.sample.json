@@ -1,0 +1,16 @@
+{
+  "ToolsPath": "C:\\Program Files\\Omnissa\\Horizon\\Server\\tools\\bin",
+  "VCenterServer": "vcenter.example.local",
+  "VCenterUser": "administrator@vsphere.local",
+  "SkipCertVerification": true,
+  "ApiServer": "cs01.vdi.example.local",
+  "ApiUser": "svc-horizon-ro",
+  "ApiDomain": "EXAMPLE",
+  "ClientUuid": "",
+  "EsxiHost": "esx01.example.local",
+  "LogRetentionDays": 90,
+  "OrphanAgeDays": 1,
+  "HorizonAdvisorPath": "",
+  "LastRun": "",
+  "LastRunVersion": ""
+}

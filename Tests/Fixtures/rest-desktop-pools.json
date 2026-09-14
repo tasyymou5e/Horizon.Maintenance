@@ -1,0 +1,23 @@
+[
+  {
+    "id": "d0000000-0000-4000-8000-00000000000a",
+    "name": "W11-POOL-01",
+    "display_name": "Windows 11 Instant Clones",
+    "type": "AUTOMATED",
+    "source": "INSTANT_CLONE",
+    "enabled": true,
+    "provisioning_enabled": false,
+    "pending_image_state": "PENDING",
+    "access_group_id": "g0000000-0000-4000-8000-000000000001"
+  },
+  {
+    "id": "d0000000-0000-4000-8000-00000000000b",
+    "name": "W11-POOL-02",
+    "display_name": "Windows 11 Task Workers",
+    "type": "AUTOMATED",
+    "source": "INSTANT_CLONE",
+    "enabled": true,
+    "provisioning_enabled": true,
+    "access_group_id": "g0000000-0000-4000-8000-000000000001"
+  }
+]

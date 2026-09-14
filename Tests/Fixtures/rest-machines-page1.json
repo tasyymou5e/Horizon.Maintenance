@@ -1,0 +1,57 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000001",
+    "name": "W11-POOL-01-001",
+    "desktop_pool_id": "d0000000-0000-4000-8000-00000000000a",
+    "state": "AVAILABLE",
+    "operation_state": "CONNECTED",
+    "user_id": null,
+    "agent_version": "8.16.0",
+    "managed_machine_type": "VIRTUAL_CENTER",
+    "type": "VIRTUAL_CENTER"
+  },
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000002",
+    "name": "W11-POOL-01-002",
+    "desktop_pool_id": "d0000000-0000-4000-8000-00000000000a",
+    "state": "CONNECTED",
+    "operation_state": "CONNECTED",
+    "user_id": "u0000000-0000-4000-8000-0000000000f1",
+    "agent_version": "8.16.0",
+    "managed_machine_type": "VIRTUAL_CENTER",
+    "type": "VIRTUAL_CENTER"
+  },
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000003",
+    "name": "W11-POOL-01-003",
+    "desktop_pool_id": "d0000000-0000-4000-8000-00000000000a",
+    "state": "ERROR",
+    "operation_state": "ERROR",
+    "user_id": null,
+    "agent_version": "8.16.0",
+    "managed_machine_type": "VIRTUAL_CENTER",
+    "type": "VIRTUAL_CENTER"
+  },
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000005",
+    "name": "W11-POOL-01-005",
+    "desktop_pool_id": "d0000000-0000-4000-8000-00000000000a",
+    "state": "DELETING",
+    "operation_state": "DELETING",
+    "user_id": null,
+    "agent_version": "8.16.0",
+    "managed_machine_type": "VIRTUAL_CENTER",
+    "type": "VIRTUAL_CENTER"
+  },
+  {
+    "id": "a1b2c3d4-0002-4000-8000-000000000014",
+    "name": "W11-POOL-02-014",
+    "desktop_pool_id": "d0000000-0000-4000-8000-00000000000b",
+    "state": "AGENT_UNREACHABLE",
+    "operation_state": "AGENT_UNREACHABLE",
+    "user_id": null,
+    "agent_version": "8.14.0",
+    "managed_machine_type": "VIRTUAL_CENTER",
+    "type": "VIRTUAL_CENTER"
+  }
+]

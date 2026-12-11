@@ -33,10 +33,6 @@ More in [screenshots/](screenshots/README.md).
 
 ![Interactive menu](screenshots/02-menu.png)
 
-**Prerequisite check** (`-Task PrereqCheck`)
-
-![Prerequisite check](screenshots/04-prereqcheck.png)
-
 <details>
 <summary>More: startup, quit summary, dry-run tasks</summary>
 

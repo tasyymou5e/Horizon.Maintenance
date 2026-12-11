@@ -403,3 +403,9 @@ of brackets.
   <https://docs.omnissa.com/Horizon-Administration-V2603/CommandsforManagingAuthenticators>
 - URL content redirection settings (vdmutil) —
   <https://docs.omnissa.com/Horizon-Remote-Desktop-Features-V2603/ManagingURLContentRedirectionSettingsinHorizon8>
+
+## Need help with this in production?
+
+Built and maintained by **Eric Orr** at [WCC Group](https://wccgroup.net), an independent consultancy for VDI (Omnissa Horizon, Citrix, Azure Virtual Desktop), hybrid cloud, infrastructure and Zero Trust security.
+
+Want a second set of eyes on your environment, or help rolling this out? Get in touch at [wccgroup.net](https://wccgroup.net) or follow [WCC Group on LinkedIn](https://www.linkedin.com/company/wcc-group-llc/).

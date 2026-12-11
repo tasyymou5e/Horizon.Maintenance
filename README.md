@@ -23,6 +23,43 @@ the prerequisite check says which.
 
 ---
 
+## Screenshots
+
+Console output from v1.2.0 under PowerShell 7.4.6. Taken on a test host rather
+than a Connection Server, so the prerequisite failures shown are expected.
+More in [screenshots/](screenshots/README.md).
+
+**Interactive menu**
+
+![Interactive menu](screenshots/02-menu.png)
+
+**Prerequisite check** (`-Task PrereqCheck`)
+
+![Prerequisite check](screenshots/04-prereqcheck.png)
+
+<details>
+<summary>More: startup, quit summary, dry-run tasks</summary>
+
+**Startup and tools-path prompt**
+
+![Startup](screenshots/01-startup.png)
+
+**Quit and session summary**
+
+![Session summary](screenshots/03-quit-summary.png)
+
+**Service health, dry run** (`-Task ServiceHealth -DryRun`)
+
+![Service health dry run](screenshots/05-servicehealth-dryrun.png)
+
+**Log maintenance, dry run** (`-Task LogMaintenance -DryRun`)
+
+![Log maintenance dry run](screenshots/06-logmaintenance-dryrun.png)
+
+</details>
+
+---
+
 ## Quick start
 
 Interactive, on a Connection Server:
